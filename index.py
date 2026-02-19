@@ -1,2 +1,1 @@
-print('main')
-print('dev')
+print("hi")
